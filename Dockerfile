@@ -1,4 +1,4 @@
-FROM clux/muslrust:1.100.0-stable AS builder
+FROM clux/muslrust:1.100.1-stable AS builder
 WORKDIR /usr/src/bilderna
 
 COPY . .
