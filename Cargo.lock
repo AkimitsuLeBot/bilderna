@@ -402,9 +402,9 @@ dependencies = [
 
 [[package]]
 name = "awc"
-version = "3.11.1"
+version = "3.11.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4736d94d874fc1077e90ce95eeea5e2ade7d804fcfd2c1aaf758a70688ffc37b"
+checksum = "adce26450b15062c94940dd44266016069fa89451d0378bc71feb2b512c9e1b7"
 dependencies = [
  "actix-codec",
  "actix-http",
